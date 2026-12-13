@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3eee5">
+  <title>Atelier Books — Your Story, Beautifully Told</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Atelier Books home">ATELIER <span>BOOKS</span></a>
+    <span class="edition">PERSONAL EDITION</span>
+  </header>
+
+  <main>
+    <section id="studio" class="studio screen active">
+      <div class="intro">
+        <p class="eyebrow">YOUR STORY. YOUR WORLD.</p>
+        <h1>Create your<br><em>visual legacy.</em></h1>
+        <p class="intro-copy">Turn your photographs and memories into a beautifully curated coffee-table book.</p>
+      </div>
+
+      <form id="book-form" class="editor">
+        <div class="field-group">
+          <label for="author">01 — THE AUTHOR</label>
+          <input id="author" name="author" type="text" placeholder="Your name">
+        </div>
+        <div class="field-group">
+          <label for="book-title">02 — BOOK TITLE</label>
+          <input id="book-title" name="title" type="text" placeholder="e.g. The Art of Being Me">
+        </div>
+        <div class="field-group">
+          <label for="story">03 — YOUR STORY</label>
+          <textarea id="story" name="story" rows="5" placeholder="Tell the story behind these photographs — your journey, memories, passions and milestones."></textarea>
+        </div>
+        <div class="field-group">
+          <label>04 — PHOTOGRAPH COLLECTION</label>
+          <label class="upload-zone" for="photos">
+            <span class="upload-symbol">＋</span>
+            <strong>Add your photographs</strong>
+            <span>Choose multiple JPG, PNG, WEBP or GIF images</span>
+            <input id="photos" name="photos" type="file" accept="image/*" multiple>
+          </label>
+          <p id="photo-count" class="photo-count" aria-live="polite">No photographs selected yet.</p>
+          <div id="photo-preview" class="photo-grid"></div>
+        </div>
+        <div class="field-group">
+          <label for="style">05 — EDITORIAL STYLE</label>
+          <select id="style" name="style">
+            <option value="fashion">High-fashion editorial</option>
+            <option value="minimal">Minimalist luxury</option>
+            <option value="warm">Warm lifestyle photography</option>
+            <option value="classic">Classic black and white</option>
+          </select>
+        </div>
+        <p id="form-error" class="error" role="alert"></p>
+        <button class="button button-dark create-button" type="submit">Create my coffee-table book <span>→</span></button>
+        <p class="privacy-note">Your photos stay in this browser. This demo does not upload them to a server.</p>
+      </form>
+    </section>
+
+    <section id="reader" class="reader screen" aria-label="Your digital photo book">
+      <div class="reader-heading">
+        <button id="edit-book" class="button button-outline" type="button">← Edit book</button>
+        <div>
+          <p class="eyebrow">THE PERSONAL EDITION</p>
+          <h2 id="reader-title">Your Story</h2>
+        </div>
+        <button id="fullscreen" class="button button-outline" type="button">Full screen ⛶</button>
+      </div>
+
+      <div class="book-stage">
+        <div id="book-spread" class="book-spread" aria-live="polite">
+          <article id="left-page" class="book-page left-page"></article>
+          <article id="right-page" class="book-page right-page"></article>
+        </div>
+      </div>
+
+      <nav class="book-controls" aria-label="Book navigation">
+        <button id="previous-page" class="arrow-button" type="button" aria-label="Previous spread">←</button>
+        <div class="page-status">
+          <span id="page-label">COVER</span>
+          <div class="progress-track"><div id="progress" class="progress-fill"></div></div>
+        </div>
+        <button id="next-page" class="arrow-button" type="button" aria-label="Next spread">→</button>
+      </nav>
+      <p class="reader-hint">USE THE ARROWS OR YOUR KEYBOARD TO TURN THE PAGES</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">A PERSONAL COLLECTION · BEAUTIFULLY TOLD</footer>
+  <script src="app.js"></script>
+</body>
+</html>
